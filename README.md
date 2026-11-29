@@ -95,7 +95,7 @@ python3 tokcat.py --verbose       # 输出详细请求日志和错误堆栈
 ## 费用估算
 
 - 价格单位为每 100 万 Token 的 USD，默认覆盖 Anthropic、OpenAI、DeepSeek 和部分 Gemini 模型。
-- **设置 → 模型价格** 可以直接编辑；长上下文阶梯价、DeepSeek 峰谷价等高级规则保存在 `config/prices.json`，编辑简单价格时不会覆盖它们。手动修改该 JSON 后需要重启 TokCat 才会生效。
+- **设置 → 模型价格** 可以直接编辑；长上下文阶梯价、DeepSeek 峰谷价等高级规则保存在 `config/prices.json`（首次启动自动生成），编辑简单价格时不会覆盖它们。手动修改该 JSON 后需要重启 TokCat 才会生效。
 - 没有配置价格的模型不参与费用计算；KPI 会显示「价格覆盖率」，设置中会列出未配价模型。
 - 费用是按公开 API 价格计算的参考值。订阅套餐、企业协议、中转服务的实际扣费可能不同。
 - DeepSeek 高峰时段按 2 倍估算（UTC 周一至周五 01:00–04:00、06:00–10:00），暂不处理中国节假日。
@@ -122,7 +122,8 @@ TokCat/
 │   ├── db.py              # SQLite 表结构
 │   └── config.py / util.py
 ├── web/                   # 仪表盘前端（HTML/CSS/JS + Chart.js）
-├── config/                # prices.json / 可选的 tokcat.json
+├── mac/                   # 原生 macOS App（SwiftUI/AppKit）
+├── config/                # tokcat.example.json；首次运行生成 prices.json
 ├── data/                  # tokcat.db（运行时生成）
 ├── vendor/                # zstandard 解压组件
 └── tests/                 # 解析器、计费、索引测试
@@ -144,3 +145,7 @@ python3 -m unittest discover -s tests -v
 - 各工具的日志格式会随版本变化；解析失败会在「设置 → 数据源」里显示错误，不影响原始日志。
 - 全量扫描大日志需要时间；日常使用增量刷新即可。
 - `vendor/zstandard` 按当前 Python 3.9（macOS arm64）打包。如果更换 Python 版本，请重新执行 `python3 -m pip install --target vendor zstandard`，否则压缩历史日志会被跳过并在设置里显示错误。
+
+## License
+
+本项目采用 MIT License，详见 [LICENSE](LICENSE)。第三方组件（Chart.js、zstandard）保留各自许可证。
