@@ -1,0 +1,17 @@
+{
+  "enabled_sources": [
+    "claude_code",
+    "codex",
+    "deepseek_harness",
+    "gemini_cli",
+    "copilot_cli"
+  ],
+  "roots": {
+    "claude_code": ["~/.claude/projects"],
+    "codex": ["~/.codex/sessions", "~/.codex/archived_sessions"],
+    "deepseek_harness": ["~/.dsh"],
+    "gemini_cli": ["~/.gemini/tmp", "~/.gemini/sessions"],
+    "copilot_cli": ["~/.copilot"]
+  },
+  "auto_refresh_on_open": true
+}

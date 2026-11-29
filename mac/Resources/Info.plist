@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>TokCat</string>
+    <key>CFBundleDisplayName</key>
+    <string>TokCat</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.tokcat.menubar</string>
+    <key>CFBundleExecutable</key>
+    <string>TokCatMenu</string>
+    <key>CFBundleIconFile</key>
+    <string>TokCat.icns</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsLocalNetworking</key>
+        <true/>
+    </dict>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.developer-tools</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.tokcat.menubar</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>tokcat</string>
+            </array>
+        </dict>
+    </array>
+    <key>TokCatProjectRoot</key>
+    <string>__PROJECT_ROOT__</string>
+</dict>
+</plist>

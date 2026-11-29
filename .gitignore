@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.log
+
+# Runtime data and user-specific settings
+data/
+config/tokcat.json
+config/prices.json
+
+# Native app build products
+mac/build/
+
+# SQLite sidecars
+*.db
+*.db-wal
+*.db-shm
